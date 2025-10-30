@@ -1,0 +1,27 @@
+{
+  "name": "full-backend",
+  "version": "1.0.0",
+  "description": "full stack backend tutorial",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mackopkai/fullstack-backend.git"
+  },
+  "keywords": [
+    "nodejs",
+    "react"
+  ],
+  "author": "mackop",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mackopkai/fullstack-backend/issues"
+  },
+  "homepage": "https://github.com/mackopkai/fullstack-backend#readme",
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
